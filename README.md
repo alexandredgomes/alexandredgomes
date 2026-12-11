@@ -5,7 +5,13 @@ Personal profile and developer portfolio — Alexandre Daniel Gomes.
 
 ### Desenvolvedor Web & Mobile | Estudante de CTeSP em Programação de Aplicações
 
-\<p align="left">   \<a href="[https://github.com/alexandredgomes](https://github.com/alexandredgomes)">     \<img src="[https://img.shields.io/badge/GitHub-alexandredgomes-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-alexandredgomes-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a>   \<img src="[https://img.shields.io/badge/Portugal-Almada-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Portugal-Almada-2ea44f?style=for-the-badge\&logo=googlemaps\&logoColor=white)" alt="Localização">   \<img src="[https://img.shields.io/badge/Open_to-Internships-blue?style=for-the-badge](https://img.shields.io/badge/Open_to-Internships-blue?style=for-the-badge)" alt="Disponível para estágios"> \</p>
+<p align="left">
+  <a href="https://github.com/alexandredgomes">
+    <img src="https://img.shields.io/badge/GitHub-alexandredgomes-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <img src="https://img.shields.io/badge/Portugal-Almada-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Localização">
+  <img src="https://img.shields.io/badge/Open_to-Internships-blue?style=for-the-badge" alt="Disponível para estágios">
+</p>
 
 Sou estudante de **Programação em Web, Dispositivos e Aplicações Móveis (CTeSP)** no **Instituto Politécnico Jean Piaget – Campus de Almada**, interessado no desenvolvimento de aplicações web, mobile e soluções tecnológicas.
 
@@ -26,28 +32,30 @@ Tenho desenvolvido projetos individuais e em equipa, procurando melhorar continu
 
 ### Linguagens de Programação
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,python,java](https://skillicons.dev/icons?i=html,css,js,ts,python,java)" alt="Linguagens de programação"> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java" alt="Linguagens de programação">
+</p>
 
 ### Frameworks e Desenvolvimento Web / Mobile
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,flask,react](https://skillicons.dev/icons?i=nodejs,express,flask,react)" alt="Frameworks e tecnologias">
-&#x20; \<img src="[https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_Native-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" alt="React Native">
-&#x20; \<img src="[https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white](https://img.shields.io/badge/Expo-000020?style=flat-square\&logo=expo\&logoColor=white)" alt="Expo">
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,react" alt="Frameworks e tecnologias">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo">
+</p>
 
 ### Bases de Dados
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" alt="Bases de dados">
-&#x20; \<img src="[https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white](https://img.shields.io/badge/Mongoose-880000?style=flat-square\&logo=mongoose\&logoColor=white)" alt="Mongoose">
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Bases de dados">
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose">
+</p>
 
 ### Ferramentas e Ambiente de Desenvolvimento
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" alt="Ferramentas">
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Ferramentas">
+</p>
 
 ---
 
@@ -128,16 +136,24 @@ Estou aberto a oportunidades de **estágio, primeiro emprego e colaboração em 
 
 Estou disponível para trocar ideias, conhecer outros desenvolvedores e explorar oportunidades na área tecnológica.
 
-\<p align="left">   \<a href="[https://github.com/alexandredgomes](https://github.com/alexandredgomes)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">   \</a>   \<!-- Substitui LINK_DO_LINKEDIN pelo endereço real do teu LinkedIn -->   \<a href="LINK_DO_LINKEDIN">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/alexandredgomes">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <!-- Substitui LINK_DO_LINKEDIN pelo endereço real do teu LinkedIn -->
+  <a href="LINK_DO_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
 
-\<!-- Adiciona aqui o teu email profissional quando estiveres pronto para o divulgar. -->
+<!-- Adiciona aqui o teu email profissional quando estiveres pronto para o divulgar. -->
 
 ---
 
-\<p align="center">
-&#x20; \<i>"A evolução na programação acontece através da prática, da curiosidade e da vontade de aprender continuamente."\</i>
-\</p>
+<p align="center">
+  <i>"A evolução na programação acontece através da prática, da curiosidade e da vontade de aprender continuamente."</i>
+</p>
 
-\<p align="center">
-&#x20; ⭐ Obrigado pela visita ao meu perfil!
-\</p>
+<p align="center">
+  ⭐ Obrigado pela visita ao meu perfil!
+</p>
