@@ -146,8 +146,6 @@ Estou disponível para trocar ideias, conhecer outros desenvolvedores e explorar
   </a>
 </p>
 
-<!-- Adiciona aqui o teu email profissional quando estiveres pronto para o divulgar. -->
-
 ---
 
 <p align="center">
