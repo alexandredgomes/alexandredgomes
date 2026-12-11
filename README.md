@@ -33,7 +33,7 @@ Tenho desenvolvido projetos individuais e em equipa, procurando melhorar continu
 ### Linguagens de Programação
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java" alt="Linguagens de programação">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python" alt="Linguagens de programação">
 </p>
 
 ### Frameworks e Desenvolvimento Web / Mobile
@@ -48,13 +48,14 @@ Tenho desenvolvido projetos individuais e em equipa, procurando melhorar continu
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Bases de dados">
+  <img src="https://img.shields.io/badge/SQL-Relational%20Database-4479A1?style=flat-square" alt="SQL">
   <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose">
 </p>
 
 ### Ferramentas e Ambiente de Desenvolvimento
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Ferramentas">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Ferramentas">
 </p>
 
 ---
@@ -134,15 +135,19 @@ Estou aberto a oportunidades de **estágio, primeiro emprego e colaboração em 
 
 ## 📫 Contactos
 
-Estou disponível para trocar ideias, conhecer outros desenvolvedores e explorar oportunidades na área tecnológica.
+Estou disponível para trocar ideias, conhecer outros desenvolvedores e explorar oportunidades na área tecnológica
 
 <p align="left">
   <a href="https://github.com/alexandredgomes">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <!-- Substitui LINK_DO_LINKEDIN pelo endereço real do teu LinkedIn -->
-  <a href="LINK_DO_LINKEDIN">
+
+  <a href="https://www.linkedin.com/in/alexandredanielgomes">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+
+  <a href="mailto:alexandredanielgomes524@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contacta--me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
 
